@@ -3,877 +3,418 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cheong Wai Lung — Wine &amp; Spirits Leader · International Sake Authority</title>
-<meta name="description" content="Cheong Wai Lung — Sales Manager, International Kikisake-shi, and Digital Commerce specialist with 30+ years in Singapore's premium drinks industry.">
+<title>Cheong Wai Lung — Sales Leader · Digital Marketer · International Kikisake-shi</title>
+<meta name="description" content="Cheong Wai Lung: 30 years in wine, sake & spirits sales in Singapore. International Kikisake-shi, digital marketing specialist and founder of RYU SAKE JOURNAL®.">
 <style>
-/* ── RESET ── */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px}
-body{font-family:'Segoe UI',Arial,sans-serif;background:#f7f8fa;color:#1a1a2e;line-height:1.7;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{text-decoration:none;color:inherit}
-
-/* ── TOKENS ── */
 :root{
-  --navy:#1a1a2e;
-  --blue:#16213e;
-  --accent:#c9a84c;
-  --accent2:#a8853a;
-  --red:#8b1a2e;
-  --white:#ffffff;
-  --bg:#f7f8fa;
-  --bg2:#eef0f5;
-  --muted:#6b7280;
-  --border:#e2e5eb;
-  --r:10px;
-  --shadow:0 2px 16px rgba(26,26,46,.08);
-  --shadow-lg:0 8px 40px rgba(26,26,46,.13);
+  --wine:#4a1218;
+  --wine-deep:#33090e;
+  --wine-mid:#5c1a21;
+  --gold:#c9a24b;
+  --gold-light:#e2c884;
+  --cream:#f7f1e6;
+  --ink:#2a2025;
+  --paper:#fdfaf4;
+  --muted:#8a7a6d;
+  --radius:14px;
 }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.65}
+h1,h2,h3,.sans{font-family:'Segoe UI',system-ui,-apple-system,sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--wine)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.eyebrow{font-family:'Segoe UI',sans-serif;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.sec-title{font-size:clamp(1.6rem,3.5vw,2.3rem);margin:.35em 0 .6em;color:var(--wine-deep);font-weight:700}
+section{padding:72px 0}
 
-/* ── SCROLL PROGRESS ── */
-#spb{position:fixed;top:0;left:0;height:3px;width:0%;z-index:9999;background:linear-gradient(90deg,var(--accent2),var(--accent));pointer-events:none;transition:width .05s linear}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(51,9,14,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,75,.35)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:'Segoe UI',sans-serif;color:var(--cream);font-weight:700;letter-spacing:.12em;font-size:.95rem;text-decoration:none}
+.brand span{color:var(--gold)}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{color:var(--cream);text-decoration:none;font-family:'Segoe UI',sans-serif;font-size:.85rem;letter-spacing:.06em;opacity:.85}
+.nav-links a:hover{color:var(--gold-light);opacity:1}
+.nav-cta{background:var(--gold);color:var(--wine-deep)!important;padding:7px 14px;border-radius:999px;font-weight:700;opacity:1!important}
+@media(max-width:700px){.nav-links{display:none}}
 
-/* ── BACK TO TOP ── */
-#btt{
-  position:fixed;bottom:1.8rem;right:1.8rem;z-index:800;
-  width:44px;height:44px;border-radius:50%;
-  background:var(--navy);color:#fff;border:none;
-  display:flex;align-items:center;justify-content:center;cursor:pointer;
-  box-shadow:var(--shadow-lg);opacity:0;transform:translateY(10px);
-  transition:opacity .3s,transform .3s;pointer-events:none;font-size:1.2rem
-}
-#btt.vis{opacity:1;transform:translateY(0);pointer-events:auto}
-#btt:hover{background:var(--accent);transform:translateY(-2px)}
+/* HERO */
+.hero{background:radial-gradient(1200px 600px at 75% 10%,#6b2028 0%,var(--wine) 45%,var(--wine-deep) 100%);color:var(--cream);padding:70px 0 80px;position:relative;overflow:hidden}
+.hero::after{content:"酒の旅";position:absolute;right:-20px;bottom:-40px;font-size:11rem;opacity:.05;font-weight:700;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;font-weight:800}
+.hero h1 em{color:var(--gold-light);font-style:normal}
+.hero .roles{margin:14px 0 4px;font-family:'Segoe UI',sans-serif;font-size:.92rem;letter-spacing:.04em;color:var(--gold-light)}
+.hero p.lead{margin-top:16px;font-size:1.06rem;max-width:34em;color:#eaddc8}
+.hero-actions{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;text-decoration:none;font-family:'Segoe UI',sans-serif;font-weight:700;font-size:.92rem;letter-spacing:.03em;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--wine-deep);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.btn-ghost{border:1.5px solid rgba(247,241,230,.55);color:var(--cream)}
+.hero-contact{margin-top:26px;display:flex;gap:18px;flex-wrap:wrap;font-family:'Segoe UI',sans-serif;font-size:.83rem;color:#d8c6a8}
+.hero-contact a{color:#d8c6a8;text-decoration:none}
+.hero-contact a:hover{color:var(--gold-light)}
+.portrait-frame{position:relative;max-width:360px;margin:0 auto}
+.portrait-frame::before{content:"";position:absolute;inset:-14px;border:1.5px solid rgba(201,162,75,.6);border-radius:18px;transform:rotate(-2deg)}
+.portrait-frame img{border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.portrait-cap{text-align:center;margin-top:20px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);font-family:'Segoe UI',sans-serif}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:36px}.portrait-frame{max-width:280px}}
 
-/* ── NAV ── */
-#nav{
-  position:fixed;inset:0 0 auto;z-index:900;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:.9rem 2.5rem;background:rgba(255,255,255,.95);
-  backdrop-filter:blur(12px);border-bottom:1px solid var(--border);
-  box-shadow:0 1px 8px rgba(26,26,46,.06)
-}
-.brand{display:flex;align-items:center;gap:.8rem}
-.mono{
-  width:38px;height:38px;border-radius:9px;flex-shrink:0;
-  background:var(--navy);color:var(--accent);
-  display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:.85rem;letter-spacing:.02em
-}
-.brand-name{font-weight:700;font-size:.95rem;color:var(--navy)}
-.brand-sub{font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
-.nav-links{display:flex;gap:1.8rem;list-style:none}
-.nav-links a{font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);transition:color .2s}
-.nav-links a:hover,.nav-links a.on{color:var(--navy)}
-.nav-cta{
-  background:var(--navy);color:#fff;font-size:.78rem;font-weight:700;
-  letter-spacing:.06em;text-transform:uppercase;padding:.5rem 1.3rem;
-  border-radius:50px;transition:background .2s,transform .2s
-}
-.nav-cta:hover{background:var(--accent2);transform:translateY(-1px)}
-.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
-.burger span{width:22px;height:2px;background:var(--navy);border-radius:2px;display:block}
+/* STATS */
+.stats{background:var(--cream);padding:54px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.stat .num{font-family:'Segoe UI',sans-serif;font-size:clamp(2.2rem,5vw,3.2rem);font-weight:800;color:var(--wine);line-height:1}
+.stat .num sup{font-size:.5em;color:var(--gold)}
+.stat .lbl{margin-top:8px;font-family:'Segoe UI',sans-serif;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:30px 14px}}
 
-/* ── HERO ── */
-#hero{
-  min-height:100svh;display:flex;align-items:center;
-  padding:100px 0 64px;
-  background:linear-gradient(135deg,#1a1a2e 0%,#16213e 60%,#0f3460 100%);
-  position:relative;overflow:hidden
-}
-.hero-dots{
-  position:absolute;inset:0;opacity:.04;
-  background-image:radial-gradient(circle,#fff 1px,transparent 1px);
-  background-size:28px 28px
-}
-.hero-inner{
-  position:relative;z-index:2;
-  display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:center;
-  max-width:1140px;margin:0 auto;padding:0 2rem
-}
-.status-pill{
-  display:inline-flex;align-items:center;gap:.5rem;
-  background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.35);
-  border-radius:50px;padding:.28rem .9rem;
-  font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
-  margin-bottom:1.2rem
-}
-.dot-pulse{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
-.hero-h1{font-size:clamp(2.8rem,5.5vw,5rem);font-weight:800;color:#fff;line-height:1.05;margin-bottom:.9rem}
-.hero-h1 span{color:var(--accent)}
-.hero-roles{display:flex;flex-wrap:wrap;gap:.35rem .55rem;margin-bottom:1.5rem}
-.role-tag{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.55)}
-.role-sep{color:rgba(201,168,76,.4)}
-.hero-bio{
-  font-size:.97rem;color:rgba(255,255,255,.8);line-height:1.85;
-  max-width:500px;margin-bottom:1.8rem;
-  padding-left:1rem;border-left:3px solid var(--accent)
-}
-.hero-bio strong{color:#fff}
-.contact-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
-.chip-link{
-  display:flex;align-items:center;gap:.4rem;
-  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
-  border-radius:8px;padding:.38rem .85rem;
-  font-size:.78rem;color:rgba(255,255,255,.85);transition:all .22s
-}
-.chip-link:hover{background:rgba(201,168,76,.15);border-color:rgba(201,168,76,.4);color:var(--accent)}
-.chip-link svg{width:13px;height:13px;fill:var(--accent);flex-shrink:0}
-.hero-btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn-primary{
-  display:inline-flex;align-items:center;gap:.5rem;
-  background:var(--accent);color:var(--navy);
-  font-size:.82rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
-  padding:.82rem 1.8rem;border-radius:50px;box-shadow:0 4px 20px rgba(201,168,76,.35);
-  transition:all .25s
-}
-.btn-primary:hover{background:#d4ae55;transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,168,76,.45)}
-.btn-ghost{
-  display:inline-flex;align-items:center;gap:.5rem;
-  background:transparent;color:rgba(255,255,255,.8);
-  font-size:.82rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;
-  padding:.82rem 1.8rem;border-radius:50px;border:1px solid rgba(255,255,255,.2);
-  transition:all .25s
-}
-.btn-ghost:hover{border-color:rgba(255,255,255,.5);color:#fff}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.about p{margin-bottom:1em}
+.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.pill{font-family:'Segoe UI',sans-serif;font-size:.78rem;background:var(--cream);border:1px solid #e3d5bb;color:var(--wine);padding:6px 13px;border-radius:999px}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
 
-/* photo */
-.photo-wrap{display:flex;justify-content:center;align-items:center}
-.photo-frame{
-  position:relative;width:320px;max-width:100%
-}
-.photo-ring{
-  position:absolute;inset:-6px;border-radius:50%;
-  background:conic-gradient(var(--accent) 0%,rgba(255,255,255,.05) 35%,var(--accent) 65%,rgba(255,255,255,.05) 85%,var(--accent) 100%);
-  animation:spin 10s linear infinite
-}
-@keyframes spin{to{transform:rotate(360deg)}}
-.photo-ring-mask{position:absolute;inset:5px;border-radius:50%;background:#16213e}
-.photo-frame img{
-  position:relative;z-index:2;width:100%;aspect-ratio:1/1;
-  object-fit:cover;object-position:center top;border-radius:50%;
-  border:4px solid #16213e
-}
-.badge{
-  position:absolute;z-index:10;border-radius:var(--r);
-  box-shadow:0 8px 32px rgba(0,0,0,.35);backdrop-filter:blur(4px)
-}
-.badge-exp{
-  bottom:10px;right:-8px;
-  background:linear-gradient(135deg,#fff,#f0f0f0);
-  padding:.65rem 1rem;text-align:center;border:1px solid var(--border)
-}
-.badge-exp .big{font-size:1.9rem;font-weight:900;color:var(--navy);line-height:1}
-.badge-exp .small{font-size:.55rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:.2rem}
-.badge-sake{
-  top:14px;left:-10px;
-  background:linear-gradient(135deg,var(--red),#5a0f1e);
-  padding:.5rem .8rem;border:1px solid rgba(255,255,255,.1)
-}
-.badge-sake .s1{font-size:.58rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.65)}
-.badge-sake .s2{font-size:.8rem;color:#fff;font-weight:700;margin-top:.08rem}
+/* RADAR */
+.radar-sec{background:linear-gradient(180deg,var(--wine-deep),var(--wine));color:var(--cream)}
+.radar-sec .sec-title{color:var(--cream)}
+.radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+#radar{width:100%;max-width:460px;margin:0 auto;display:block}
+.radar-legend{list-style:none}
+.radar-legend li{display:flex;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px solid rgba(201,162,75,.25);font-family:'Segoe UI',sans-serif;font-size:.9rem}
+.radar-legend .val{color:var(--gold-light);font-weight:700}
+@media(max-width:820px){.radar-grid{grid-template-columns:1fr}}
 
-/* ── STATS ── */
-#stats{padding:5rem 0;background:#fff}
-.section-label{
-  font-size:.7rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;
-  color:var(--accent2);display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem
-}
-.section-label::before{content:'';width:24px;height:2px;background:var(--accent)}
-.section-title{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;color:var(--navy);margin-bottom:2.5rem}
-.wrap{max-width:1140px;margin:0 auto;padding:0 2rem}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
-.stat-card{
-  background:var(--bg);border:1px solid var(--border);border-radius:var(--r);
-  padding:2rem 1.2rem;text-align:center;
-  transition:transform .25s,box-shadow .25s,border-color .25s
-}
-.stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--accent)}
-.stat-icon{font-size:1.6rem;margin-bottom:.6rem}
-.stat-num{
-  font-size:clamp(2.4rem,3.5vw,3.4rem);font-weight:900;color:var(--navy);
-  line-height:1;display:flex;justify-content:center;align-items:baseline;gap:1px
-}
-.stat-sfx{font-size:1.2rem;font-weight:700;color:var(--accent)}
-.stat-label{font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:.5rem}
+/* TIMELINE */
+.tl-sec{background:var(--paper)}
+.tl-year{font-family:'Segoe UI',sans-serif;font-size:clamp(3rem,9vw,5rem);font-weight:800;color:var(--wine);line-height:1;text-align:center}
+.tl-slider-wrap{margin:26px auto 8px;max-width:760px;padding:0 6px}
+input[type=range].tl-slider{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--gold) var(--fill,0%),#e6dcc8 var(--fill,0%));outline:none;cursor:grab;touch-action:pan-y}
+input[type=range].tl-slider:active{cursor:grabbing}
+input[type=range].tl-slider::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--wine);border:3px solid var(--gold);box-shadow:0 3px 10px rgba(0,0,0,.3);cursor:grab}
+input[type=range].tl-slider::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--wine);border:3px solid var(--gold);box-shadow:0 3px 10px rgba(0,0,0,.3);cursor:grab}
+.tl-scale{display:flex;justify-content:space-between;max-width:760px;margin:6px auto 0;font-family:'Segoe UI',sans-serif;font-size:.72rem;color:var(--muted);padding:0 6px}
+.tl-card{max-width:760px;margin:30px auto 0;background:#fff;border:1px solid #eadfc9;border-left:5px solid var(--gold);border-radius:var(--radius);padding:28px 30px;box-shadow:0 10px 30px rgba(74,18,24,.08);transition:opacity .25s}
+.tl-card.fade{opacity:0}
+.tl-role{font-family:'Segoe UI',sans-serif;font-weight:800;font-size:1.25rem;color:var(--wine-deep)}
+.tl-org{font-family:'Segoe UI',sans-serif;color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 12px}
+.tl-desc{font-size:.98rem}
+.tl-hint{text-align:center;font-family:'Segoe UI',sans-serif;font-size:.78rem;color:var(--muted);margin-top:14px}
 
-/* ── SKILLS ── */
-#skills{padding:5rem 0;background:var(--bg)}
-.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.skill-groups{display:flex;flex-direction:column;gap:1.8rem}
-.skill-group-title{
-  font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);
-  display:flex;align-items:center;gap:.5rem;margin-bottom:.6rem
-}
-.skill-group-title::after{content:'';flex:1;height:1px;background:var(--border)}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.tag{
-  font-size:.76rem;font-weight:500;color:var(--navy);
-  background:#fff;border:1px solid var(--border);
-  border-radius:6px;padding:.24rem .7rem;transition:all .2s;cursor:default
-}
-.tag:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-.radar-box{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;box-shadow:var(--shadow)}
-canvas#radar{max-width:400px;width:100%}
+/* CREDENTIALS */
+.cred-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cred{background:#fff;border:1px solid #eadfc9;border-radius:var(--radius);padding:22px;box-shadow:0 6px 18px rgba(74,18,24,.05)}
+.cred h3{font-size:1rem;color:var(--wine-deep);margin-bottom:6px}
+.cred p{font-size:.85rem;color:var(--muted);font-family:'Segoe UI',sans-serif}
+.cred .tag{display:inline-block;margin-bottom:10px;font-family:'Segoe UI',sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+@media(max-width:820px){.cred-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cred-grid{grid-template-columns:1fr}}
 
-/* ── CAREER ── */
-#career{padding:5rem 0;background:#fff}
-.timeline-header{display:flex;align-items:flex-end;gap:2rem;margin-bottom:1.2rem;flex-wrap:wrap}
-.tl-year-display{
-  font-size:clamp(4rem,8vw,7rem);font-weight:900;
-  color:transparent;-webkit-text-stroke:2px var(--navy);
-  line-height:.9;letter-spacing:-.04em;min-width:200px
-}
-.tl-controls{flex:1;min-width:260px}
-.tl-hint{
-  font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--muted);margin-bottom:.7rem;display:flex;align-items:center;gap:.4rem
-}
-.tl-hint em{color:var(--accent2);font-style:normal}
-input#tls{
-  -webkit-appearance:none;appearance:none;
-  width:100%;height:4px;border-radius:2px;background:var(--bg2);outline:none;cursor:grab
-}
-input#tls:active{cursor:grabbing}
-input#tls::-webkit-slider-thumb{
-  -webkit-appearance:none;width:26px;height:26px;border-radius:50%;
-  background:#fff;border:3px solid var(--navy);cursor:grab;
-  box-shadow:0 2px 12px rgba(26,26,46,.2);transition:transform .18s,box-shadow .18s
-}
-input#tls::-webkit-slider-thumb:hover{transform:scale(1.25);box-shadow:0 4px 18px rgba(26,26,46,.3)}
-input#tls::-moz-range-thumb{width:26px;height:26px;border-radius:50%;border:3px solid var(--navy);background:#fff;cursor:grab}
-input#tls::-moz-range-progress{background:var(--navy);height:4px;border-radius:2px}
-input#tls::-moz-range-track{background:var(--bg2);height:4px;border-radius:2px}
-.tl-year-labels{display:flex;justify-content:space-between;margin-top:.4rem}
-.tl-yr-lbl{font-size:.63rem;font-weight:600;color:var(--muted);cursor:pointer;transition:color .2s;user-select:none}
-.tl-yr-lbl.on{color:var(--navy)}
-.tl-dots-row{display:flex;gap:.4rem;flex-wrap:wrap;margin:1.2rem 0 1.8rem}
-.tl-dot{width:10px;height:10px;border-radius:50%;background:var(--bg2);border:2px solid var(--border);cursor:pointer;transition:all .22s}
-.tl-dot.on{background:var(--navy);border-color:var(--navy);box-shadow:0 0 0 4px rgba(26,26,46,.12);transform:scale(1.35)}
-.tl-stage{min-height:280px}
-.tl-card{display:none;animation:fadeup .32s ease}
-.tl-card.on{display:flex;flex-direction:column}
-@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.card-head{
-  display:flex;gap:1rem;align-items:flex-start;
-  background:var(--navy);border-radius:var(--r) var(--r) 0 0;padding:1.4rem 1.6rem
-}
-.card-num{
-  width:46px;height:46px;border-radius:9px;flex-shrink:0;
-  background:var(--accent);color:var(--navy);
-  display:flex;align-items:center;justify-content:center;
-  font-size:1.1rem;font-weight:900
-}
-.card-meta h3{font-size:1rem;color:#fff;font-weight:700;margin-bottom:.18rem}
-.card-meta .co{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.card-meta .per{font-size:.72rem;color:rgba(255,255,255,.55);margin-top:.1rem}
-.card-body{
-  background:#fff;border:1px solid var(--border);border-top:none;
-  border-radius:0 0 var(--r) var(--r);padding:1.2rem 1.6rem
-}
-.card-list{list-style:none}
-.card-list li{
-  font-size:.84rem;color:#374151;line-height:1.65;
-  padding:.28rem 0 .28rem 1.3rem;position:relative;
-  border-bottom:1px solid var(--bg2)
-}
-.card-list li:last-child{border-bottom:none}
-.card-list li::before{content:'▸';position:absolute;left:0;color:var(--accent2);font-size:.62rem;top:.44rem}
+/* CONTACT */
+.contact{background:linear-gradient(135deg,var(--wine-deep),var(--wine) 60%,#6b2028);color:var(--cream);text-align:center}
+.contact .sec-title{color:var(--cream)}
+.contact-cards{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:30px 0 34px}
+.ccard{background:rgba(247,241,230,.07);border:1px solid rgba(201,162,75,.4);border-radius:var(--radius);padding:20px 30px;min-width:220px}
+.ccard .k{font-family:'Segoe UI',sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light)}
+.ccard .v{margin-top:6px;font-family:'Segoe UI',sans-serif;font-weight:600}
+.ccard a{color:var(--cream);text-decoration:none}
+.ccard a:hover{color:var(--gold-light)}
+footer{background:var(--wine-deep);color:#b39a86;text-align:center;padding:26px 12px;font-family:'Segoe UI',sans-serif;font-size:.78rem}
+footer b{color:var(--gold)}
 
-/* ── ACHIEVEMENTS ── */
-#ach{padding:5rem 0;background:var(--bg)}
-.ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
-.ach-card{
-  background:#fff;border:1px solid var(--border);border-radius:var(--r);
-  padding:1.7rem 1.5rem;position:relative;overflow:hidden;transition:all .28s
-}
-.ach-card::after{
-  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--accent2),var(--accent));
-  transform:scaleX(0);transition:transform .35s;transform-origin:left
-}
-.ach-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:transparent}
-.ach-card:hover::after{transform:scaleX(1)}
-.ach-icon{font-size:1.9rem;margin-bottom:.9rem}
-.ach-card h4{font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:.45rem}
-.ach-card p{font-size:.8rem;color:var(--muted);line-height:1.65}
-
-/* ── CREDENTIALS ── */
-#creds{padding:5rem 0;background:#fff}
-.creds-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:2.2rem}
-.cred-item{
-  display:flex;gap:.9rem;align-items:flex-start;
-  background:var(--bg);border:1px solid var(--border);border-radius:var(--r);
-  padding:1.1rem 1.3rem;transition:all .22s
-}
-.cred-item:hover{border-color:var(--navy);background:#fff;box-shadow:var(--shadow);transform:translateX(3px)}
-.cred-icon{
-  width:40px;height:40px;border-radius:8px;flex-shrink:0;
-  background:var(--navy);color:var(--accent);
-  display:flex;align-items:center;justify-content:center;font-size:1.1rem
-}
-.cred-text h4{font-size:.87rem;font-weight:700;color:var(--navy);margin-bottom:.1rem}
-.cred-text .inst{font-size:.73rem;color:var(--muted)}
-.cred-text .yr{font-size:.7rem;color:var(--accent2);font-weight:600;margin-top:.14rem}
-.lang-label{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem;display:flex;align-items:center;gap:.5rem}
-.lang-label::before{content:'';width:20px;height:2px;background:var(--accent)}
-.lang-chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.lang-chip{
-  font-size:.79rem;font-weight:500;color:var(--navy);
-  background:var(--bg);border:1px solid var(--border);
-  border-radius:7px;padding:.36rem .85rem;transition:all .2s
-}
-.lang-chip:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
-
-/* ── CONTACT ── */
-#contact{
-  padding:6rem 0;background:linear-gradient(135deg,#1a1a2e,#16213e);text-align:center
-}
-.contact-inner{position:relative;z-index:1}
-.contact-inner .section-label{justify-content:center;margin-bottom:1rem;color:var(--accent)}
-.contact-inner .section-label::before{background:var(--accent)}
-.contact-inner h2{font-size:clamp(1.8rem,3.5vw,3rem);font-weight:800;color:#fff;margin-bottom:.6rem}
-.contact-inner p{font-size:.9rem;color:rgba(255,255,255,.6);max-width:440px;margin:0 auto 2.2rem;line-height:1.7}
-.contact-cards{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
-.contact-card{
-  display:flex;align-items:center;gap:.8rem;
-  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
-  border-radius:var(--r);padding:.95rem 1.4rem;min-width:210px;transition:all .25s
-}
-.contact-card:hover{background:rgba(201,168,76,.12);border-color:rgba(201,168,76,.4);transform:translateY(-3px)}
-.contact-card .ic{font-size:1.3rem;flex-shrink:0}
-.contact-card .lbl{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)}
-.contact-card .val{font-size:.83rem;color:#fff;margin-top:.08rem;font-weight:500}
-
-/* ── FOOTER ── */
-footer{background:#111827;padding:2rem;text-align:center}
-.ft-name{font-size:1.1rem;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-bottom:.25rem}
-.ft-role{font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35)}
-.ft-divider{color:rgba(255,255,255,.12);margin:1rem 0;font-size:.7rem}
-.ft-copy{font-size:.65rem;color:rgba(255,255,255,.25)}
-
-/* ── SCROLL REVEAL ── */
-[data-sr]{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-[data-sr].sr{opacity:1;transform:none}
-[data-sr="1"]{transition-delay:.1s}
-[data-sr="2"]{transition-delay:.2s}
-[data-sr="3"]{transition-delay:.3s}
-
-/* ── RESPONSIVE ── */
-@media(max-width:960px){
-  .hero-inner{grid-template-columns:1fr;text-align:center;gap:2.5rem}
-  .photo-wrap{order:-1}
-  .hero-roles,.contact-chips,.hero-btns{justify-content:center}
-  .hero-bio{margin:0 auto 1.6rem;border-left:none;border-top:3px solid var(--accent);padding:1rem 0 0;text-align:left}
-  .stats-grid{grid-template-columns:repeat(2,1fr)}
-  .skills-grid{grid-template-columns:1fr;gap:2.5rem}
-  .ach-grid{grid-template-columns:repeat(2,1fr)}
-  .creds-grid{grid-template-columns:1fr}
-  .photo-frame{width:260px}
-  .tl-year-display{min-width:unset}
-}
-@media(max-width:640px){
-  #nav{padding:.75rem 1.2rem}
-  .nav-links{
-    display:none;flex-direction:column;gap:.8rem;
-    position:absolute;top:57px;left:0;right:0;
-    background:rgba(255,255,255,.98);padding:1.3rem 1.6rem;
-    border-bottom:1px solid var(--border);box-shadow:var(--shadow)
-  }
-  .nav-links.open{display:flex}
-  .nav-cta{display:none}
-  .burger{display:flex}
-  .wrap{padding:0 1.2rem}
-  .ach-grid{grid-template-columns:1fr}
-  .timeline-header{flex-direction:column;align-items:flex-start}
-  .photo-frame{width:220px}
-  .card-head{flex-direction:column}
-  .contact-cards{flex-direction:column;align-items:center}
-  .contact-card{min-width:unset;width:100%;max-width:320px}
-  #btt{bottom:1.2rem;right:1.2rem}
-}
-@media print{
-  #nav,#spb,#btt,.hero-btns,.burger{display:none!important}
-  #hero{min-height:auto;padding:2rem 0}
-  body{background:#fff;color:#000}
-}
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 
-<div id="spb"></div>
-<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
-
-<!-- NAV -->
-<nav id="nav">
-  <a class="brand" href="#hero">
-    <div class="mono">CWL</div>
-    <div>
-      <div class="brand-name">Cheong Wai Lung</div>
-      <div class="brand-sub">Wine &amp; Spirits · Sake Authority</div>
-    </div>
-  </a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#stats">Overview</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#career">Career</a></li>
-    <li><a href="#ach">Highlights</a></li>
-    <li><a href="#creds">Credentials</a></li>
-  </ul>
-  <a class="nav-cta" href="mailto:cwlzwl2422@gmail.com">Hire Me</a>
-  <div class="burger" id="burger" onclick="document.getElementById('navLinks').classList.toggle('open')">
-    <span></span><span></span><span></span>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">CHEONG WAI LUNG <span>· 酒の旅</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="nav-cta" href="Cheong_Wai_Lung_Resume.pdf" download>Resume PDF</a></li>
+    </ul>
   </div>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-dots"></div>
-  <div class="hero-inner">
-
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
     <div>
-      <div class="status-pill" data-sr>
-        <span class="dot-pulse"></span>Open to Senior Leadership · Singapore
+      <p class="eyebrow">Singapore · Wine, Sake &amp; Spirits · Digital Marketing</p>
+      <h1>Three decades of sales leadership.<br><em>One of Southeast Asia's leading sake specialists.</em></h1>
+      <p class="roles">Sales Manager · Digital Marketing Specialist · International Kikisake-shi · Founder, RYU SAKE JOURNAL®</p>
+      <p class="lead">I turn deep product expertise into commercial results — building B2B portfolios across Singapore's top restaurants, hotels and retailers, negotiating directly with Japanese breweries, and pairing 30 years of relationship-driven selling with modern digital marketing, e-commerce and AI content skills.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="Cheong_Wai_Lung_Resume.pdf" download>Download Resume (PDF)</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
       </div>
-      <h1 class="hero-h1" data-sr="1">
-        Cheong <span>Wai Lung</span>
-      </h1>
-      <div class="hero-roles" data-sr="1">
-        <span class="role-tag">Wine &amp; Spirits Sales Manager</span>
-        <span class="role-sep">·</span>
-        <span class="role-tag">International Kikisake-shi</span>
-        <span class="role-sep">·</span>
-        <span class="role-tag">Omnichannel Digital Commerce</span>
-      </div>
-      <p class="hero-bio" data-sr="2">
-        Results-driven commercial leader with <strong>30+ years</strong> shaping Singapore's premium drinks landscape.
-        One of Southeast Asia's foremost sake authorities — bridging deep product mastery from Japanese brewery
-        sourcing to exclusive SKU negotiation, with modern AI-powered digital marketing. Seeking a senior role in
-        wine, spirits, or omnichannel retail.
-      </p>
-      <div class="contact-chips" data-sr="2">
-        <a class="chip-link" href="tel:+6590109629">
-          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-          +65 9010 9629
-        </a>
-        <a class="chip-link" href="mailto:cwlzwl2422@gmail.com">
-          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          cwlzwl2422@gmail.com
-        </a>
-        <a class="chip-link" href="https://linkedin.com/in/cheong-wailung-331b9b1b8" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-        <span class="chip-link">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-          Singapore
-        </span>
-      </div>
-      <div class="hero-btns" data-sr="3">
-        <a class="btn-primary" href="mailto:cwlzwl2422@gmail.com">✉ Get In Touch</a>
-        <a class="btn-ghost" href="https://linkedin.com/in/cheong-wailung-331b9b1b8" target="_blank" rel="noopener">View LinkedIn ↗</a>
-        <a class="btn-ghost" href="Cheong_Wai_Lung_Resume.pdf" download>↓ Download CV</a>
+      <div class="hero-contact sans">
+        <span>📍 Singapore</span>
+        <a href="tel:+6590109629">📞 +65 9010 9629</a>
+        <a href="mailto:cwlzwl2422@gmail.com">✉️ cwlzwl2422@gmail.com</a>
       </div>
     </div>
+    <div>
+      <div class="portrait-frame">
+        <img src="portrait.jpg" alt="Cheong Wai Lung in a RYU SAKE JOURNAL happi coat, standing before the brand's dragon emblem">
+      </div>
+      <p class="portrait-cap">RYU SAKE JOURNAL® — 酒の旅</p>
+    </div>
+  </div>
+</header>
 
-    <div class="photo-wrap">
-      <div class="photo-frame" data-sr="2">
-        <div class="photo-ring"></div>
-        <div class="photo-ring-mask"></div>
-        <img src="Professional studio portrait in suit.png" alt="Cheong Wai Lung — Professional Portrait"
-             onerror="this.src='Cheong_Profile.jpg.png'">
-        <div class="badge badge-sake">
-          <div class="s1">Kikisake-shi</div>
-          <div class="s2">No. 116495</div>
-        </div>
-        <div class="badge badge-exp">
-          <div class="big">30<span style="font-size:1.1rem;color:var(--accent2)">+</span></div>
-          <div class="small">Years<br>Experience</div>
-        </div>
+<div class="stats" id="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><div class="num"><span data-count="30">0</span><sup>+</sup></div><div class="lbl">Years in Wine &amp; Spirits</div></div>
+    <div class="stat"><div class="num"><span data-count="14">0</span></div><div class="lbl">Year Tenure, Single Portfolio</div></div>
+    <div class="stat"><div class="num"><span data-count="17">0</span><sup>+</sup></div><div class="lbl">Professional Certifications</div></div>
+    <div class="stat"><div class="num"><span data-count="5">0</span></div><div class="lbl">Languages &amp; Dialects</div></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <p class="eyebrow">Professional Profile</p>
+      <h2 class="sec-title">Rare depth, renewed relevance</h2>
+      <div class="about">
+        <p>Few sales leaders can claim both an <strong>International Kikisake-shi</strong> title from Japan and a track record of building and running a specialist e-commerce business end-to-end. As founder-operator of <strong>RYUSAKE</strong>, I managed the full commercial cycle — supplier sourcing in Japan, procurement, inventory, digital campaigns and B2B key accounts.</p>
+        <p>Before that: a 14-year tenure at Whistler Wine &amp; Spirits with industry-leading client retention, followed by senior sales roles at TIPPS and GSME serving Singapore's premium Japanese restaurants, luxury hotels and specialty retail.</p>
+        <p>Recently re-armed with qualifications from <strong>SIT (Digital Product Management)</strong>, <strong>NUS Business School (Financial Analysis)</strong> and <strong>Harvard Business Impact (Finance Essentials)</strong> — I bring old-school relationship selling and new-school digital execution in one profile.</p>
       </div>
     </div>
-
+    <div class="reveal">
+      <p class="eyebrow">Core Competencies</p>
+      <h2 class="sec-title">What I bring to the table</h2>
+      <div class="pill-row">
+        <span class="pill">B2B Key Account Management</span><span class="pill">Consultative Selling</span>
+        <span class="pill">Supplier Negotiations (Japan)</span><span class="pill">Category Planning</span>
+        <span class="pill">Brand Activation &amp; Events</span><span class="pill">E-Commerce Strategy</span>
+        <span class="pill">SEO &amp; SEM</span><span class="pill">Social Media Marketing</span>
+        <span class="pill">AI Content Creation</span><span class="pill">Digital Product Management</span>
+        <span class="pill">Data Analytics</span><span class="pill">Sake Education &amp; Consultancy</span>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- STATS -->
-<section id="stats">
+<section class="radar-sec" id="skills">
+  <div class="wrap radar-grid">
+    <div>
+      <p class="eyebrow">Skill Radar</p>
+      <h2 class="sec-title">A hybrid commercial profile</h2>
+      <p style="max-width:32em;color:#eaddc8">Depth where it matters — sake &amp; spirits expertise and key account sales — reinforced by certified, current digital capabilities. Scroll and watch the radar draw itself.</p>
+      <ul class="radar-legend" id="radar-legend"></ul>
+    </div>
+    <div><canvas id="radar" width="560" height="560" aria-label="Radar chart of core skills"></canvas></div>
+  </div>
+</section>
+
+<section class="tl-sec" id="journey">
   <div class="wrap">
-    <div class="section-label" data-sr>By The Numbers</div>
-    <div class="stats-grid">
-      <div class="stat-card" data-sr>
-        <div class="stat-icon">🗓️</div>
-        <div class="stat-num"><span class="cnt" data-t="30">0</span><span class="stat-sfx">+</span></div>
-        <div class="stat-label">Years of Experience</div>
-      </div>
-      <div class="stat-card" data-sr="1">
-        <div class="stat-icon">🏢</div>
-        <div class="stat-num"><span class="cnt" data-t="14">0</span></div>
-        <div class="stat-label">Years at Whistler Wine</div>
-      </div>
-      <div class="stat-card" data-sr="2">
-        <div class="stat-icon">🎓</div>
-        <div class="stat-num"><span class="cnt" data-t="10">0</span><span class="stat-sfx">+</span></div>
-        <div class="stat-label">Certifications &amp; Qualifications</div>
-      </div>
-      <div class="stat-card" data-sr="3">
-        <div class="stat-icon">🌏</div>
-        <div class="stat-num"><span class="cnt" data-t="5">0</span></div>
-        <div class="stat-label">Languages Spoken</div>
-      </div>
+    <div style="text-align:center"><p class="eyebrow">Career Timeline</p>
+    <h2 class="sec-title">Drag through 30 years — year by year</h2></div>
+    <div class="tl-year" id="tl-year">1995</div>
+    <div class="tl-slider-wrap">
+      <input type="range" class="tl-slider" id="tl-slider" min="1995" max="2026" step="1" value="1995" aria-label="Career year selector">
     </div>
+    <div class="tl-scale"><span>1995</span><span>2001</span><span>2008</span><span>2015</span><span>2021</span><span>2026</span></div>
+    <div class="tl-card" id="tl-card">
+      <div class="tl-role" id="tl-role"></div>
+      <div class="tl-org" id="tl-org"></div>
+      <p class="tl-desc" id="tl-desc"></p>
+    </div>
+    <p class="tl-hint">◀ Drag the slider or use arrow keys to travel through the career ▶</p>
   </div>
 </section>
 
-<!-- SKILLS + RADAR -->
-<section id="skills">
+<section id="credentials">
   <div class="wrap">
-    <div class="section-label" data-sr>Core Competencies</div>
-    <div class="section-title" data-sr="1">Skills &amp; Expertise</div>
-    <div class="skills-grid">
-      <div class="skill-groups" data-sr>
-        <div>
-          <div class="skill-group-title">Sales &amp; Account Management</div>
-          <div class="tags">
-            <span class="tag">B2B Sales</span><span class="tag">Key Account Management</span>
-            <span class="tag">Consultative Selling</span><span class="tag">Supplier Negotiations</span>
-            <span class="tag">Category Planning</span><span class="tag">Pipeline Management</span>
-          </div>
-        </div>
-        <div>
-          <div class="skill-group-title">Industry &amp; Product Expertise</div>
-          <div class="tags">
-            <span class="tag">Japanese Sake (Kikisake-shi)</span><span class="tag">Wine &amp; Spirits</span>
-            <span class="tag">Brand Activation</span><span class="tag">Event Management</span>
-            <span class="tag">Portfolio Development</span><span class="tag">Brewery Sourcing</span>
-          </div>
-        </div>
-        <div>
-          <div class="skill-group-title">Digital Marketing &amp; E-Commerce</div>
-          <div class="tags">
-            <span class="tag">SEO &amp; SEM</span><span class="tag">Social Media Marketing</span>
-            <span class="tag">AI Marketing Tools</span><span class="tag">Content Production</span>
-            <span class="tag">Data Analytics</span><span class="tag">Omnichannel Retail</span>
-          </div>
-        </div>
-        <div>
-          <div class="skill-group-title">Digital Product &amp; Strategy</div>
-          <div class="tags">
-            <span class="tag">Digital Product Management</span><span class="tag">Agile Methodologies</span>
-            <span class="tag">UX Design</span><span class="tag">E-Commerce Strategy</span><span class="tag">Retail Analytics</span>
-          </div>
-        </div>
-      </div>
-      <div class="radar-box" data-sr="2">
-        <canvas id="radar"></canvas>
-      </div>
+    <div style="text-align:center"><p class="eyebrow">Credentials</p>
+    <h2 class="sec-title">Certified, from Tokyo to Harvard</h2></div>
+    <div class="cred-grid">
+      <div class="cred reveal"><span class="tag">Sake · Japan</span><h3>International Kikisake-shi (No. 116495)</h3><p>Sake Service Institute International, Japan — 2016. The gold-standard sake sommelier credential.</p></div>
+      <div class="cred reveal"><span class="tag">Sake · Japan</span><h3>Certified Sake Professional (CSP)</h3><p>Sake Education Council, Japan — 2014, with Certificate of Intensive Sake Study.</p></div>
+      <div class="cred reveal"><span class="tag">Wine</span><h3>Maison Malesan Exclusive Wine Diploma</h3><p>Maison Malesan / Sopéxa — 2007.</p></div>
+      <div class="cred reveal"><span class="tag">Business</span><h3>Finance Essentials · Financial Analysis</h3><p>Harvard Business Impact (2026) &amp; NUS Business School (2026) — finance for business decisions.</p></div>
+      <div class="cred reveal"><span class="tag">Digital</span><h3>Digital Product Management (SCTP)</h3><p>Singapore Institute of Technology (SIT) — 2026. Agile, UX and digital product strategy.</p></div>
+      <div class="cred reveal"><span class="tag">Marketing &amp; AI</span><h3>10+ WSQ Marketing &amp; AI Modules</h3><p>Nanyang Polytechnic, SIRS, NTUC LearningHub — AI content creation (96-hr), social media, market trend analysis, emerging tech and more (2022–2026).</p></div>
     </div>
   </div>
 </section>
 
-<!-- CAREER TIMELINE -->
-<section id="career">
+<section class="contact" id="contact">
   <div class="wrap">
-    <div class="section-label" data-sr>Career Journey</div>
-    <div class="section-title" data-sr="1">30 Years of Impact</div>
-    <div class="timeline-header">
-      <div class="tl-year-display" id="tlYr">1995</div>
-      <div class="tl-controls">
-        <div class="tl-hint"><em>↔</em>&nbsp;Drag to explore career milestones</div>
-        <input type="range" id="tls" min="0" max="7" value="0" step="1">
-        <div class="tl-year-labels" id="tlYrRow"></div>
-      </div>
+    <p class="eyebrow">Contact</p>
+    <h2 class="sec-title">Let's talk about your next growth chapter</h2>
+    <p style="max-width:36em;margin:0 auto;color:#eaddc8">Open to senior sales, key account and digital commerce leadership roles across wine, sake &amp; spirits, hospitality, retail and e-commerce.</p>
+    <div class="contact-cards">
+      <div class="ccard"><div class="k">Phone</div><div class="v"><a href="tel:+6590109629">+65 9010 9629</a></div></div>
+      <div class="ccard"><div class="k">Email</div><div class="v"><a href="mailto:cwlzwl2422@gmail.com">cwlzwl2422@gmail.com</a></div></div>
+      <div class="ccard"><div class="k">Location</div><div class="v">Singapore · Class 3 Licence</div></div>
     </div>
-    <div class="tl-dots-row" id="tlDots"></div>
-    <div class="tl-stage" id="tlStage"></div>
+    <a class="btn btn-gold" href="Cheong_Wai_Lung_Resume.pdf" download>Download Full Resume (PDF)</a>
   </div>
 </section>
 
-<!-- ACHIEVEMENTS -->
-<section id="ach">
-  <div class="wrap">
-    <div class="section-label" data-sr>Key Highlights</div>
-    <div class="section-title" data-sr="1">Selected Achievements</div>
-    <div class="ach-grid">
-      <div class="ach-card" data-sr>
-        <div class="ach-icon">🍶</div>
-        <h4>Southeast Asia's Sake Authority</h4>
-        <p>Holds both International Kikisake-shi (No. 116495) and Certified Sake Professional credentials — a rare dual-certification placing him among the foremost sake experts in the region.</p>
-      </div>
-      <div class="ach-card" data-sr="1">
-        <div class="ach-icon">🚀</div>
-        <h4>Founded RYU SAKE JOURNAL®</h4>
-        <p>Built a specialist online sake and spirits brand from zero — managing sourcing from Japanese breweries, digital marketing, B2B account development, and content publishing (酒の旅).</p>
-      </div>
-      <div class="ach-card" data-sr="2">
-        <div class="ach-icon">🤝</div>
-        <h4>Direct Brewery Partnerships</h4>
-        <p>Secured exclusive supply agreements with Japanese breweries, expanding premium and exclusive SKU portfolios while improving gross margins across distribution channels.</p>
-      </div>
-      <div class="ach-card" data-sr>
-        <div class="ach-icon">📈</div>
-        <h4>14-Year Client Retention Record</h4>
-        <p>Exceptional 14-year tenure at Whistler Wine &amp; Spirits, delivering consistent year-on-year revenue growth and industry-leading client retention rates.</p>
-      </div>
-      <div class="ach-card" data-sr="1">
-        <div class="ach-icon">📲</div>
-        <h4>Multi-Channel Digital Campaigns</h4>
-        <p>Designed and executed AI-powered digital marketing campaigns achieving measurable growth in brand reach, website traffic, and new B2B and B2C customer acquisition.</p>
-      </div>
-      <div class="ach-card" data-sr="2">
-        <div class="ach-icon">🎓</div>
-        <h4>Harvard · NUS · SIT Qualified</h4>
-        <p>Executive education at Harvard Business Impact, NUS Business School, and Singapore Institute of Technology — combining 30 years of commercial expertise with cutting-edge digital strategy.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CREDENTIALS -->
-<section id="creds">
-  <div class="wrap">
-    <div class="section-label" data-sr>Education &amp; Certifications</div>
-    <div class="section-title" data-sr="1">Credentials</div>
-    <div class="creds-grid">
-      <div class="cred-item" data-sr><div class="cred-icon">🎓</div><div class="cred-text"><h4>Diploma in Retail (E-Commerce: Omni-Channel)</h4><p class="inst">Singapore Institute of Retail Studies / Nanyang Polytechnic</p><p class="yr">Conferred 21 May 2026</p></div></div>
-      <div class="cred-item" data-sr="1"><div class="cred-icon">💻</div><div class="cred-text"><h4>SCTP Digital Product Management</h4><p class="inst">Singapore Institute of Technology (SIT)</p><p class="yr">2026</p></div></div>
-      <div class="cred-item" data-sr><div class="cred-icon">📊</div><div class="cred-text"><h4>Financial Analysis &amp; Business Decisions</h4><p class="inst">NUS Business School</p><p class="yr">Feb – Mar 2026</p></div></div>
-      <div class="cred-item" data-sr="1"><div class="cred-icon">🏛️</div><div class="cred-text"><h4>Finance Essentials</h4><p class="inst">Harvard Business Impact</p><p class="yr">Mar 2026</p></div></div>
-      <div class="cred-item" data-sr><div class="cred-icon">🍶</div><div class="cred-text"><h4>International Kikisake-shi · No. 116495</h4><p class="inst">Sake Service Institute International, Japan</p><p class="yr">Sep 2016</p></div></div>
-      <div class="cred-item" data-sr="1"><div class="cred-icon">🏅</div><div class="cred-text"><h4>Certified Sake Professional (CSP)</h4><p class="inst">Sake Education Council, Japan</p><p class="yr">Jul 2014</p></div></div>
-      <div class="cred-item" data-sr><div class="cred-icon">🍷</div><div class="cred-text"><h4>Maison Malesan Exclusive Wine Diploma</h4><p class="inst">Maison Malesan / Sopéxa</p><p class="yr">Oct 2007</p></div></div>
-      <div class="cred-item" data-sr="1"><div class="cred-icon">🤖</div><div class="cred-text"><h4>AI Tools for Creative Professionals + Image &amp; Video Production WSQ</h4><p class="inst">NTUC LearningHub</p><p class="yr">Nov 2025</p></div></div>
-    </div>
-    <div class="lang-label" data-sr>Languages</div>
-    <div class="lang-chips" data-sr="1">
-      <span class="lang-chip">🇬🇧 English</span>
-      <span class="lang-chip">🇨🇳 Chinese (Written)</span>
-      <span class="lang-chip">🗣️ Mandarin</span>
-      <span class="lang-chip">🗣️ Hokkien</span>
-      <span class="lang-chip">🗣️ Cantonese</span>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap contact-inner">
-    <div class="section-label" data-sr style="justify-content:center">Let's Connect</div>
-    <h2 data-sr="1">Ready to Build Something Great?</h2>
-    <p data-sr="2">Seeking a senior leadership role in wine, spirits, or omnichannel retail. Open to opportunities across Singapore and Southeast Asia.</p>
-    <div class="contact-cards" data-sr="3">
-      <a class="contact-card" href="tel:+6590109629"><div class="ic">📞</div><div><div class="lbl">Call Direct</div><div class="val">+65 9010 9629</div></div></a>
-      <a class="contact-card" href="mailto:cwlzwl2422@gmail.com"><div class="ic">✉️</div><div><div class="lbl">Email</div><div class="val">cwlzwl2422@gmail.com</div></div></a>
-      <a class="contact-card" href="https://linkedin.com/in/cheong-wailung-331b9b1b8" target="_blank" rel="noopener"><div class="ic">💼</div><div><div class="lbl">LinkedIn</div><div class="val">View Full Profile ↗</div></div></a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer>
-  <div class="ft-name">Cheong Wai Lung</div>
-  <div class="ft-role">Wine &amp; Spirits Sales Manager · International Kikisake-shi · Singapore</div>
-  <div class="ft-divider">── ✦ ──</div>
-  <div class="ft-copy">© 2026 Cheong Wai Lung · All rights reserved</div>
+  <b>CHEONG WAI LUNG</b> · Founder, RYU SAKE JOURNAL® 酒の旅 · International Kikisake-shi<br>
+  © 2026 · Singapore
 </footer>
 
 <script>
-/* ── scroll progress + back to top ── */
-addEventListener('scroll',()=>{
-  const h=document.documentElement,b=document.body;
-  const st=h.scrollTop||b.scrollTop,sh=(h.scrollHeight||b.scrollHeight)-h.clientHeight;
-  document.getElementById('spb').style.width=(sh>0?st/sh*100:0)+'%';
-  document.getElementById('btt').classList.toggle('vis',scrollY>400);
-},{passive:true});
-
-/* ── scroll reveal ── */
-new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('sr')}),{threshold:.1})
-  .observe&&document.querySelectorAll('[data-sr]').forEach(el=>{
-    new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('sr')}),{threshold:.1}).observe(el)
-  });
-
-/* ── count-up ── */
-const ease=t=>1-Math.pow(1-t,3);
-function countUp(el){
-  const tgt=+el.dataset.t,dur=1800,s=performance.now();
-  (function f(now){
-    const p=Math.min((now-s)/dur,1);
-    el.textContent=Math.floor(ease(p)*tgt);
-    p<1?requestAnimationFrame(f):el.textContent=tgt;
-  })(s);
+/* ---------- 1. COUNT-UP STATS ---------- */
+function animateCount(el){
+  const target=+el.dataset.count, dur=1600, t0=performance.now();
+  function tick(t){
+    const p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
+    el.textContent=Math.round(target*e);
+    if(p<1)requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
 }
-new IntersectionObserver(e=>e.forEach(x=>{
-  if(x.isIntersecting&&!x.target.dataset.done){x.target.dataset.done='1';countUp(x.target);}
-}),{threshold:.5})
-  .observe&&document.querySelectorAll('.cnt').forEach(el=>{
-    new IntersectionObserver(e=>e.forEach(x=>{
-      if(x.isIntersecting&&!x.target.dataset.done){x.target.dataset.done='1';countUp(x.target);}
-    }),{threshold:.5}).observe(el);
+const statObs=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      en.target.querySelectorAll('[data-count]').forEach(animateCount);
+      statObs.unobserve(en.target);
+    }
   });
+},{threshold:.4});
+statObs.observe(document.getElementById('stats'));
 
-/* ── radar chart ── */
-(()=>{
-  const cvs=document.getElementById('radar');
-  const SIZE=400,DPR=Math.min(window.devicePixelRatio||1,3);
-  cvs.width=SIZE*DPR;cvs.height=SIZE*DPR;
-  cvs.style.width=SIZE+'px';cvs.style.height=SIZE+'px';
-  const ctx=cvs.getContext('2d');
-  ctx.scale(DPR,DPR);
-
-  const pts=[
-    {l:'Sales & BD',   v:95},
-    {l:'Sake Mastery', v:98},
-    {l:'Brand Mgmt',   v:90},
-    {l:'Digital Mktg', v:86},
-    {l:'E-Commerce',   v:82},
-    {l:'Leadership',   v:88},
-  ];
-  let done=false;
-
-  function draw(p){
-    const W=SIZE,H=SIZE,cx=W/2,cy=H/2,R=Math.min(W,H)*.36,n=pts.length;
-    ctx.clearRect(0,0,W,H);
-    // rings
-    for(let r=1;r<=5;r++){
-      ctx.beginPath();
-      for(let i=0;i<n;i++){
-        const a=(2*Math.PI*i/n)-Math.PI/2,x=cx+Math.cos(a)*(R*r/5),y=cy+Math.sin(a)*(R*r/5);
-        i?ctx.lineTo(x,y):ctx.moveTo(x,y);
-      }
-      ctx.closePath();
-      ctx.strokeStyle=r===5?'rgba(26,26,46,.18)':'rgba(26,26,46,.06)';
-      ctx.lineWidth=r===5?1.5:1;ctx.stroke();
-    }
-    // spokes
-    for(let i=0;i<n;i++){
-      const a=(2*Math.PI*i/n)-Math.PI/2;
-      ctx.beginPath();ctx.moveTo(cx,cy);
-      ctx.lineTo(cx+Math.cos(a)*R,cy+Math.sin(a)*R);
-      ctx.strokeStyle='rgba(26,26,46,.07)';ctx.lineWidth=1;ctx.stroke();
-    }
-    // filled polygon
-    ctx.beginPath();
-    for(let i=0;i<n;i++){
-      const a=(2*Math.PI*i/n)-Math.PI/2,rv=(pts[i].v/100)*R*p;
-      const x=cx+Math.cos(a)*rv,y=cy+Math.sin(a)*rv;
-      i?ctx.lineTo(x,y):ctx.moveTo(x,y);
-    }
-    ctx.closePath();
-    const g=ctx.createRadialGradient(cx,cy,0,cx,cy,R);
-    g.addColorStop(0,'rgba(26,26,46,.25)');
-    g.addColorStop(1,'rgba(201,168,76,.1)');
-    ctx.fillStyle=g;ctx.fill();
-    ctx.strokeStyle='#1a1a2e';ctx.lineWidth=2.5;ctx.stroke();
-    // dots + labels
-    for(let i=0;i<n;i++){
-      const a=(2*Math.PI*i/n)-Math.PI/2,rv=(pts[i].v/100)*R*p;
-      const x=cx+Math.cos(a)*rv,y=cy+Math.sin(a)*rv;
-      ctx.beginPath();ctx.arc(x,y,7,0,2*Math.PI);
-      ctx.fillStyle='rgba(26,26,46,.12)';ctx.fill();
-      ctx.beginPath();ctx.arc(x,y,4,0,2*Math.PI);
-      ctx.fillStyle='#1a1a2e';ctx.fill();
-      ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();
-      if(p>.95){
-        const lr=R+36,lx=cx+Math.cos(a)*lr,ly=cy+Math.sin(a)*lr;
-        ctx.textAlign='center';ctx.textBaseline='middle';
-        ctx.font='bold 11.5px "Segoe UI",Arial,sans-serif';ctx.fillStyle='#1a1a2e';
-        ctx.fillText(pts[i].l,lx,ly-7);
-        ctx.font='11px "Segoe UI",Arial,sans-serif';ctx.fillStyle='#a8853a';
-        ctx.fillText(pts[i].v+'%',lx,ly+8);
-      }
-    }
-  }
-  draw(0);
-
-  new IntersectionObserver(e=>{
-    e.forEach(x=>{
-      if(x.isIntersecting&&!done){
-        done=true;const s=performance.now();
-        (function f(now){
-          const p=Math.min((now-s)/1600,1);draw(ease(p));p<1&&requestAnimationFrame(f);
-        })(s);
-      }
-    });
-  },{threshold:.25}).observe(cvs);
-})();
-
-/* ── career timeline ── */
-(()=>{
-  const data=[
-    {yr:'1995',n:'01',role:'Sales Assistant',co:'DAIMARU SINGAPORE',per:'Oct 1995 – Mar 1996',
-     pts:['Front-line retail in a premier Japanese department store','Built foundational product knowledge and customer-service skills','Early immersion in Japanese retail culture and service standards']},
-    {yr:'1996',n:'02',role:'Sales Assistant & Driver',co:'MAKOTO-YA (S) PTE LTD',per:'Apr 1996 – Jun 2001',
-     pts:['Five-year foundation role spanning sales and logistics','Cultivated hospitality account relationships from scratch','First exposure to Japanese sake and spirits supply chains']},
-    {yr:'2001',n:'03',role:'Sales Manager',co:'WHISTLER WINE & SPIRITS PTE LTD',per:'Jul 2001 – Oct 2015 · 14 Years',
-     pts:['Managed a broad portfolio of Japanese restaurant and hospitality accounts','Delivered industry-leading client retention across a 14-year tenure','Expanded product placements via consultative selling and category planning','Key architect of the company\'s reputation as Singapore\'s sake specialist','Collaborated with international suppliers on co-marketing initiatives']},
-    {yr:'2007',n:'04',role:'Wine Diploma Achieved',co:'MAISON MALESAN / SOPÉXA',per:'Oct 2007',
-     pts:['Attained the Maison Malesan Exclusive Wine Diploma','Broadened formal expertise across wine categories','Cemented multi-category beverage authority alongside sake credentials']},
-    {yr:'2014',n:'05',role:'Certified Sake Professional (CSP)',co:'SAKE EDUCATION COUNCIL, JAPAN',per:'Jul 2014',
-     pts:['Achieved CSP — Japan\'s premier sake industry certification','Completed Certificate of Intensive Sake Study via Sake World','Formally recognised as a Southeast Asian sake specialist']},
-    {yr:'2016',n:'06',role:'International Kikisake-shi · No. 116495',co:'SAKE SERVICE INSTITUTE INTERNATIONAL, JAPAN',per:'Sep 2016 · Highest Global Sake Credential',
-     pts:['Awarded the prestigious International Kikisake-shi designation','Registration No. 116495 — globally recognised sake sommelier credential','Rare dual-certification holder (CSP + Kikisake-shi) in Southeast Asia']},
-    {yr:'2021',n:'07',role:'Sales Manager',co:'TIPPS PTE LTD & GSME PTE LTD',per:'Nov 2015 – Feb 2022',
-     pts:['Led premium wine and spirits sales across hospitality and retail','Cultivated long-term partnerships with Japanese restaurants and luxury hotels','Organised impactful sake tasting events and brand activations','Consistently met or exceeded annual revenue targets at TIPPS (6 years)']},
-    {yr:'2022',n:'08',role:'Founder & Sales Manager — RYU SAKE JOURNAL®',co:'RYUSAKE · 酒の旅',per:'May 2022 – Nov 2024',
-     pts:['Founded and directed a specialist online Japanese sake retailer end-to-end','Secured direct brewery supply agreements, improving margins and SKU breadth','Built AI-powered digital campaigns across social media and e-commerce','Grew loyal B2B client base of restaurants, retailers, and private collectors','Published sake education content as journalist and AI Content Creator']},
-  ];
-
-  const sl=document.getElementById('tls');
-  const yrEl=document.getElementById('tlYr');
-  const stage=document.getElementById('tlStage');
-  const dotsEl=document.getElementById('tlDots');
-  const yrRow=document.getElementById('tlYrRow');
-
-  data.forEach((d,i)=>{
-    const c=document.createElement('div');
-    c.className='tl-card'+(i===0?' on':'');
-    c.innerHTML=`<div class="card-head"><div class="card-num">${d.n}</div><div class="card-meta"><h3>${d.role}</h3><div class="co">${d.co}</div><div class="per">${d.per}</div></div></div><div class="card-body"><ul class="card-list">${d.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div>`;
-    stage.appendChild(c);
-
-    const dot=document.createElement('div');
-    dot.className='tl-dot'+(i===0?' on':'');
-    dot.title=d.yr;dot.onclick=()=>{sl.value=i;go(i)};
-    dotsEl.appendChild(dot);
-
-    const lbl=document.createElement('span');
-    lbl.className='tl-yr-lbl'+(i===0?' on':'');
-    lbl.textContent=d.yr;lbl.onclick=()=>{sl.value=i;go(i)};
-    yrRow.appendChild(lbl);
-  });
-
-  function go(i){
-    document.querySelectorAll('.tl-card').forEach((c,j)=>c.classList.toggle('on',j===i));
-    document.querySelectorAll('.tl-dot').forEach((d,j)=>d.classList.toggle('on',j===i));
-    document.querySelectorAll('.tl-yr-lbl').forEach((l,j)=>l.classList.toggle('on',j===i));
-    yrEl.textContent=data[i].yr;
-    const pct=(i/(data.length-1))*100;
-    sl.style.background=`linear-gradient(to right,var(--navy) 0%,var(--navy) ${pct}%,var(--bg2) ${pct}%,var(--bg2) 100%)`;
-  }
-  sl.addEventListener('input',()=>go(+sl.value));
-  go(0);
-
-  let played=false;
-  new IntersectionObserver(e=>{
-    e.forEach(x=>{
-      if(x.isIntersecting&&!played){
-        played=true;let i=0;
-        const iv=setInterval(()=>{i++;if(i>=data.length){clearInterval(iv);return;}sl.value=i;go(i);},500);
-      }
-    });
-  },{threshold:.3}).observe(document.getElementById('career'));
-})();
-
-/* ── active nav highlight ── */
-const navAs=document.querySelectorAll('.nav-links a');
-document.querySelectorAll('section[id]').forEach(s=>{
-  new IntersectionObserver(e=>{
-    e.forEach(x=>{
-      if(x.isIntersecting)navAs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id));
-    });
-  },{rootMargin:'-40% 0px -55% 0px'}).observe(s);
+/* ---------- 2. SELF-DRAWING RADAR CHART ---------- */
+const SKILLS=[
+  ['Sake & Spirits Expertise',98],
+  ['B2B Sales & Key Accounts',95],
+  ['Brand Activation & Events',92],
+  ['E-Commerce Strategy',88],
+  ['Digital Marketing (SEO/SEM/Social)',86],
+  ['AI Content Creation',84]
+];
+const legend=document.getElementById('radar-legend');
+SKILLS.forEach(([n,v])=>{
+  const li=document.createElement('li');
+  li.innerHTML=`<span>${n}</span><span class="val">${v}</span>`;
+  legend.appendChild(li);
 });
+const cv=document.getElementById('radar'),ctx=cv.getContext('2d');
+const CX=280,CY=280,R=210,N=SKILLS.length;
+function pt(i,frac){
+  const a=-Math.PI/2+i*2*Math.PI/N;
+  return [CX+Math.cos(a)*R*frac, CY+Math.sin(a)*R*frac];
+}
+function wrapText(text,maxLen){
+  if(text.length<=maxLen)return[text];
+  const words=text.split(' '),lines=[];let cur='';
+  words.forEach(w=>{if((cur+' '+w).trim().length>maxLen){lines.push(cur.trim());cur=w}else cur+=' '+w});
+  if(cur.trim())lines.push(cur.trim());
+  return lines;
+}
+function drawRadar(prog){ /* prog 0..1 */
+  ctx.clearRect(0,0,560,560);
+  /* grid rings */
+  ctx.strokeStyle='rgba(247,241,230,.22)';ctx.lineWidth=1;
+  for(let ring=1;ring<=4;ring++){
+    ctx.beginPath();
+    for(let i=0;i<=N;i++){const[x,y]=pt(i%N,ring/4);i?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+    ctx.stroke();
+  }
+  /* spokes + labels */
+  ctx.fillStyle='rgba(247,241,230,.85)';
+  ctx.font='600 15px Segoe UI, sans-serif';ctx.textAlign='center';
+  for(let i=0;i<N;i++){
+    const[x,y]=pt(i,1);
+    ctx.beginPath();ctx.moveTo(CX,CY);ctx.lineTo(x,y);ctx.stroke();
+    const[lx,ly]=pt(i,1.17);
+    wrapText(SKILLS[i][0],16).forEach((ln,j)=>ctx.fillText(ln,lx,ly+j*17+4));
+  }
+  /* data polygon — drawn progressively */
+  const totalSeg=N, segFloat=prog*totalSeg;
+  const pts=SKILLS.map(([,v],i)=>pt(i,v/100));
+  ctx.beginPath();
+  ctx.moveTo(pts[0][0],pts[0][1]);
+  const full=Math.floor(segFloat);
+  for(let i=1;i<=Math.min(full,N);i++){const p=pts[i%N];ctx.lineTo(p[0],p[1]);}
+  if(full<totalSeg){
+    const f=segFloat-full,a=pts[full%N],b=pts[(full+1)%N];
+    ctx.lineTo(a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f);
+  }
+  if(prog>=1)ctx.closePath();
+  ctx.strokeStyle='#e2c884';ctx.lineWidth=2.5;ctx.stroke();
+  if(prog>=1){
+    ctx.fillStyle='rgba(201,162,75,.28)';ctx.fill();
+    pts.forEach(([x,y])=>{ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fillStyle='#e2c884';ctx.fill();});
+  }
+}
+drawRadar(0);
+let radarDone=false;
+const radarObs=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting&&!radarDone){
+      radarDone=true;
+      const t0=performance.now(),dur=1800;
+      (function anim(t){
+        const p=Math.min((t-t0)/dur,1);
+        drawRadar(1-Math.pow(1-p,2));
+        if(p<1)requestAnimationFrame(anim);
+      })(t0);
+      radarObs.unobserve(en.target);
+    }
+  });
+},{threshold:.35});
+radarObs.observe(cv);
+
+/* ---------- 3. CAREER TIMELINE SLIDER ---------- */
+const ERAS=[
+  {from:1995,to:1995,role:'Sales Assistant',org:'Daimaru Singapore',desc:'Where it all began — retail sales on the floor of one of Singapore\'s iconic Japanese department stores, building the customer-first instincts that would define the next three decades.'},
+  {from:1996,to:2001,role:'Sales Assistant & Driver',org:'Makoto-Ya (S) Pte Ltd',desc:'Five years learning the Japanese F&B supply trade from the ground up — products, logistics, and the restaurant relationships that power Singapore\'s Japanese dining scene.'},
+  {from:2001,to:2015,role:'Sales Manager',org:'Whistler Wine & Spirits Pte Ltd',desc:'A landmark 14-year tenure managing a broad portfolio of Japanese restaurant and hospitality accounts. Industry-leading client retention, expanded placements through consultative selling and category planning, and co-marketing initiatives with international suppliers. Earned the CSP (2014) along the way.'},
+  {from:2015,to:2021,role:'Sales Manager',org:'TIPPS Pte Ltd',desc:'Spearheaded premium wine & spirits distribution across hospitality and retail, consistently exceeding revenue targets. Built high-value partnerships with top Japanese restaurants, luxury hotels and specialty retailers — and became an International Kikisake-shi (2016).'},
+  {from:2021,to:2022,role:'Sales Manager',org:'GSME Pte Ltd',desc:'Managed key accounts and streamlined sales operations in the competitive wine & spirits distribution sector, converting new business through consultative, tailored recommendations.'},
+  {from:2022,to:2024,role:'Sales Manager & Founder-Operator',org:'RYUSAKE',desc:'Built and ran a specialist online sake & spirits retailer end-to-end: direct supply agreements with Japanese breweries improving gross margins, multi-channel digital campaigns, and a loyal B2B base of restaurants, retailers and private collectors.'},
+  {from:2025,to:2026,role:'Founder · Digital Upskilling',org:'RYU SAKE JOURNAL® 酒の旅',desc:'Launched RYU SAKE JOURNAL® as an AI-powered sake content brand, while completing an intensive credential sprint: SIT Digital Product Management, NUS Financial Analysis, Harvard Finance Essentials, and 10+ WSQ marketing, AI and emerging-tech modules. Ready for the next senior leadership chapter.'}
+];
+const slider=document.getElementById('tl-slider'),
+      yearEl=document.getElementById('tl-year'),
+      card=document.getElementById('tl-card'),
+      roleEl=document.getElementById('tl-role'),
+      orgEl=document.getElementById('tl-org'),
+      descEl=document.getElementById('tl-desc');
+let curEra=null;
+function updateTimeline(){
+  const y=+slider.value;
+  yearEl.textContent=y;
+  slider.style.setProperty('--fill',((y-1995)/(2026-1995)*100)+'%');
+  const era=ERAS.find(e=>y>=e.from&&y<=e.to)||ERAS[ERAS.length-1];
+  if(era!==curEra){
+    curEra=era;
+    card.classList.add('fade');
+    setTimeout(()=>{
+      roleEl.textContent=era.role;
+      orgEl.textContent=era.org+'  ·  '+era.from+(era.to>era.from?'–'+era.to:'');
+      descEl.textContent=era.desc;
+      card.classList.remove('fade');
+    },120);
+  }
+}
+slider.addEventListener('input',updateTimeline);
+updateTimeline();
+
+/* ---------- reveal on scroll ---------- */
+const revObs=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');revObs.unobserve(e.target);}
+}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
 </script>
 </body>
 </html>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
